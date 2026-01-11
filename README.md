@@ -1,4 +1,4 @@
-# Airline Delays Streaming (NiFi  Kafka  ClickHouse  Power BI)
+# ynov-data-pipline – Airline Delays Streaming (NiFi  Kafka  ClickHouse  Power BI)
 
 This repository contains a pipeline to generate and stream airline delay data (NiFi  Kafka), load it into ClickHouse, and visualize it in Power BI.
 
